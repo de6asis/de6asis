@@ -52,6 +52,6 @@
 | :--- | :--- | :--- |
 | **[Agentic Invoice Extractor](https://github.com/de6asis)** | Automated data extraction pipeline parsing unstructured email invoices into normalized SQLite tables. | `Python`, `Gemini API`, `Pydantic`, `SQLite` |
 | **[Real-Time Face & Gender Detection](https://github.com/de6asis)** | Live webcam computer vision system detecting faces and classifying gender using deep learning models. | `Python`, `OpenCV`, `Caffe` |
-| **[Learnify](https://github.com/de6asis)** | Web-based learning resource aggregator featuring an integrated Gemini AI chatbot assistant. | `React`, `Tailwind CSS`, `Gemini API`, `Vercel` |
+| **[My Portfolio](https://github.com/de6asis/Debasis-Portfolio)** | Minimalist obsidian-and-crimson portfolio featuring a custom Figma-inspired multiplayer cursor assembly engine. · **[Live Demo ↗](https://your-portfolio.vercel.app)** | `React`, `Tailwind CSS`, `HTML5 Canvas`, `Vercel` |
 
 ---
